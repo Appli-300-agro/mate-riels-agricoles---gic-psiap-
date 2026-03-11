@@ -1,0 +1,17 @@
+{
+  "hosting": {
+    "site": "mate-riels-agricoles-gic-psiap",
+    "public": "dist",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
